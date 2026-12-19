@@ -87,8 +87,6 @@ def download_video(url: str, output_dir: str) -> str:
         "no_warnings": True,
         # Keep stdout reserved for the transcript; yt-dlp defaults to stdout
         "logtostderr": True,
-        # TODO: Remove syndication workaround when fixed: https://github.com/yt-dlp/yt-dlp/issues/15963
-        "extractor_args": {"twitter": {"api": ["syndication"]}},
     }
 
     print(f"Downloading video from: {url}", file=sys.stderr)
